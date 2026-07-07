@@ -1,0 +1,948 @@
+[
+  {
+    "textPayload": "2026-04-24 22:41:17,458 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4812, 'value_loss': 0.436, 'kl_loss': 2.51, 'total_loss': 2.9911, 'ratio_mean': 0.9845, 'ratio_max': 8.2176, 'did_update': False}",
+    "insertId": "12vpzlxfkptx8t",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:41:17.497844476Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:41:17.612348827Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:43:41,088 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4388, 'value_loss': 0.2659, 'kl_loss': 2.9391, 'total_loss': 3.3779, 'ratio_mean': 1.0845, 'ratio_max': 13.5019, 'did_update': False}",
+    "insertId": "10ck4jefkxkmqt",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-24T22:43:41.098046328Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:43:41.214604245Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:46:48,022 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.5726, 'value_loss': 0.2771, 'kl_loss': 2.4087, 'total_loss': 2.9812, 'ratio_mean': 1.6903, 'ratio_max': 44.2581, 'did_update': False}",
+    "insertId": "1gg7a9ufhumpl5",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:46:48.097778881Z",
+    "labels": {
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:46:48.213888147Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:47:44,987 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2536, 'value_loss': 0.6323, 'kl_loss': 2.3359, 'total_loss': 2.5895, 'ratio_mean': 0.8084, 'ratio_max': 4.68, 'did_update': False}",
+    "insertId": "u0cco4f45wsaw",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:47:45.098471355Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:47:45.216414240Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:50:32,281 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2343, 'value_loss': 0.249, 'kl_loss': 2.5984, 'total_loss': 2.8327, 'ratio_mean': 0.9846, 'ratio_max': 24.3691, 'did_update': True}",
+    "insertId": "x1jfl1fid6def",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-24T22:50:32.298784934Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:50:32.415363285Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:51:47,130 [INFO]   PPO: {'raw_score': 6, 'reward': 0.1111, 'policy_loss': 0.236, 'value_loss': 0.1473, 'kl_loss': 2.6206, 'total_loss': 2.8566, 'ratio_mean': 0.7373, 'ratio_max': 5.0218, 'did_update': False}",
+    "insertId": "1b6eyg0f65s2kh",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:51:47.298397300Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:51:47.416470942Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:54:20,667 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.581, 'value_loss': 0.1589, 'kl_loss': 2.7534, 'total_loss': 3.3344, 'ratio_mean': 1.1473, 'ratio_max': 12.1324, 'did_update': False}",
+    "insertId": "14f1u2f4gj20r",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:54:20.698436285Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:54:20.811211604Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:56:06,361 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.5573, 'value_loss': 0.6514, 'kl_loss': 3.0726, 'total_loss': 3.6299, 'ratio_mean': 1.2329, 'ratio_max': 13.0524, 'did_update': False}",
+    "insertId": "t5cpftfhwqg4n",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:56:06.497741930Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:56:06.613990636Z"
+  },
+  {
+    "textPayload": "2026-04-24 22:58:32,853 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.6531, 'value_loss': 0.3901, 'kl_loss': 2.879, 'total_loss': 3.5322, 'ratio_mean': 1.1582, 'ratio_max': 14.07, 'did_update': False}",
+    "insertId": "1rka4s3edn0u4",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T22:58:32.898026566Z",
+    "labels": {
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T22:58:33.014812433Z"
+  },
+  {
+    "textPayload": "2026-04-24 23:21:51,940 [INFO]   PPO: {'raw_score': 6, 'reward': 0.1111, 'policy_loss': 0.2474, 'value_loss': 0.141, 'kl_loss': 3.126, 'total_loss': 3.3734, 'ratio_mean': 1.0459, 'ratio_max': 7.9502, 'did_update': True}",
+    "insertId": "uuy99jfjdpyb3",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T23:21:52.098297055Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T23:21:52.211505046Z"
+  },
+  {
+    "textPayload": "2026-04-24 23:22:53,631 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.499, 'value_loss': 0.1027, 'kl_loss': 2.2956, 'total_loss': 2.7945, 'ratio_mean': 0.9709, 'ratio_max': 15.995, 'did_update': False}",
+    "insertId": "p9yo9cfcv9grm",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-24T23:22:53.698283439Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T23:22:53.814156463Z"
+  },
+  {
+    "textPayload": "2026-04-24 23:34:30,646 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4753, 'value_loss': 0.3054, 'kl_loss': 2.8868, 'total_loss': 3.3622, 'ratio_mean': 0.9979, 'ratio_max': 8.7744, 'did_update': False}",
+    "insertId": "170xhr6fbeu6yc",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-24T23:34:30.698711857Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T23:34:30.812553948Z"
+  },
+  {
+    "textPayload": "2026-04-24 23:46:42,633 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.9504, 'value_loss': 0.1122, 'kl_loss': 2.9508, 'total_loss': 3.9012, 'ratio_mean': 1.4544, 'ratio_max': 18.3646, 'did_update': False}",
+    "insertId": "1680svcf9r0kzb",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-24T23:46:42.697877138Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-24T23:46:42.821120188Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:19:10,460 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.7675, 'value_loss': 0.184, 'kl_loss': 3.0637, 'total_loss': 3.8311, 'ratio_mean': 1.3636, 'ratio_max': 24.5299, 'did_update': False}",
+    "insertId": "1do0hknfkv40ot",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-25T00:19:10.497903096Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:19:10.612454001Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:42:22,476 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.7485, 'value_loss': 0.1804, 'kl_loss': 3.0236, 'total_loss': 3.772, 'ratio_mean': 1.2304, 'ratio_max': 18.3491, 'did_update': True}",
+    "insertId": "yglnalf95ox5q",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:42:22.498530216Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:42:22.614510717Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:43:28,398 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.3788, 'value_loss': 0.3367, 'kl_loss': 2.7892, 'total_loss': 3.168, 'ratio_mean': 0.8879, 'ratio_max': 6.9143, 'did_update': False}",
+    "insertId": "iluld4fafx253",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:43:28.498669471Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:43:28.615557940Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:44:45,469 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.307, 'value_loss': 0.2942, 'kl_loss': 3.1794, 'total_loss': 3.4864, 'ratio_mean': 0.8211, 'ratio_max': 10.2643, 'did_update': False}",
+    "insertId": "1q6inupfjn0sqd",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-25T00:44:45.498974308Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:44:45.617916431Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:46:37,312 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4461, 'value_loss': 0.1674, 'kl_loss': 2.8332, 'total_loss': 3.2793, 'ratio_mean': 1.0626, 'ratio_max': 13.6374, 'did_update': False}",
+    "insertId": "6oxo3nf8o3lld",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:46:37.498024655Z",
+    "labels": {
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:46:37.613547085Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:48:50,634 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.5745, 'value_loss': 0.118, 'kl_loss': 2.6948, 'total_loss': 3.2693, 'ratio_mean': 1.2524, 'ratio_max': 12.2758, 'did_update': False}",
+    "insertId": "18ol3wvfiwb75y",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:48:50.698503371Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:48:50.816287811Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:51:02,682 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.9402, 'value_loss': 0.1527, 'kl_loss': 3.0924, 'total_loss': 4.0326, 'ratio_mean': 1.193, 'ratio_max': 17.0797, 'did_update': True}",
+    "insertId": "lx8icaf5geu1w",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:51:02.697763152Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:51:02.820601091Z"
+  },
+  {
+    "textPayload": "2026-04-25 00:52:29,753 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.5982, 'value_loss': 0.4153, 'kl_loss': 2.099, 'total_loss': 2.6971, 'ratio_mean': 1.1242, 'ratio_max': 11.6336, 'did_update': False}",
+    "insertId": "yytjf2fb4ta8f",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T00:52:29.898262772Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T00:52:30.011990918Z"
+  },
+  {
+    "textPayload": "2026-04-25 01:03:33,871 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2881, 'value_loss': 1.0723, 'kl_loss': 2.5429, 'total_loss': 2.831, 'ratio_mean': 0.8938, 'ratio_max': 4.5625, 'did_update': False}",
+    "insertId": "ukvdfofd77dbj",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T01:03:33.898147351Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T01:03:34.012232164Z"
+  },
+  {
+    "textPayload": "2026-04-25 01:16:51,345 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.7589, 'value_loss': 0.5112, 'kl_loss': 3.0227, 'total_loss': 3.7816, 'ratio_mean': 1.5062, 'ratio_max': 17.7786, 'did_update': False}",
+    "insertId": "j76atzf1qc4rk",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T01:16:51.497975731Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T01:16:51.617494336Z"
+  },
+  {
+    "textPayload": "2026-04-25 01:28:19,271 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4862, 'value_loss': 0.7949, 'kl_loss': 2.6351, 'total_loss': 3.1213, 'ratio_mean': 0.9969, 'ratio_max': 5.1546, 'did_update': False}",
+    "insertId": "172nkz3d5jr1",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-25T01:28:19.298575921Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T01:28:19.415879143Z"
+  },
+  {
+    "textPayload": "2026-04-25 01:29:22,336 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2717, 'value_loss': 0.7993, 'kl_loss': 2.2832, 'total_loss': 2.5549, 'ratio_mean': 0.7987, 'ratio_max': 3.9116, 'did_update': True}",
+    "insertId": "slvh13f1uyd9x",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-25T01:29:22.498131034Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T01:29:22.613864811Z"
+  },
+  {
+    "textPayload": "2026-04-25 01:42:32,190 [INFO]   PPO: {'raw_score': 5, 'reward': -0.1111, 'policy_loss': 0.7038, 'value_loss': 0.0914, 'kl_loss': 3.0336, 'total_loss': 3.7374, 'ratio_mean': 1.4097, 'ratio_max': 16.9137, 'did_update': False}",
+    "insertId": "skxaiof2xbl77",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T01:42:32.298166321Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T01:42:32.416241713Z"
+  },
+  {
+    "textPayload": "2026-04-25 02:05:27,460 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.7815, 'value_loss': 0.2384, 'kl_loss': 2.8332, 'total_loss': 3.6147, 'ratio_mean': 1.3987, 'ratio_max': 13.7105, 'did_update': False}",
+    "insertId": "4rpyqcf5gugi5",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T02:05:27.498666635Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T02:05:27.612978318Z"
+  },
+  {
+    "textPayload": "2026-04-25 02:07:32,151 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4902, 'value_loss': 0.2546, 'kl_loss': 3.1266, 'total_loss': 3.6168, 'ratio_mean': 0.9818, 'ratio_max': 8.3601, 'did_update': False}",
+    "insertId": "d20ldyfky10eq",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T02:07:32.297975199Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T02:07:32.410472352Z"
+  },
+  {
+    "textPayload": "2026-04-25 02:10:45,308 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.5179, 'value_loss': 0.1194, 'kl_loss': 3.0803, 'total_loss': 3.5982, 'ratio_mean': 1.1974, 'ratio_max': 14.976, 'did_update': False}",
+    "insertId": "1lha7kdfk9cth4",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T02:10:45.498011323Z",
+    "labels": {
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T02:10:45.611814103Z"
+  },
+  {
+    "textPayload": "2026-04-25 02:56:56,423 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 1.0826, 'value_loss': 0.2449, 'kl_loss': 3.0592, 'total_loss': 4.1418, 'ratio_mean': 1.4072, 'ratio_max': 22.4278, 'did_update': True}",
+    "insertId": "1izxp94f1qkmw3",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T02:56:56.498263299Z",
+    "labels": {
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T02:56:56.614527672Z"
+  },
+  {
+    "textPayload": "2026-04-25 03:07:59,718 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.3001, 'value_loss': 0.7236, 'kl_loss': 2.3275, 'total_loss': 2.6276, 'ratio_mean': 0.9196, 'ratio_max': 5.325, 'did_update': False}",
+    "insertId": "bnp849f6432m3",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T03:07:59.897800945Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T03:08:00.021071878Z"
+  },
+  {
+    "textPayload": "2026-04-25 03:26:14,985 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.4338, 'value_loss': 0.9321, 'kl_loss': 3.0375, 'total_loss': 3.4713, 'ratio_mean': 0.9211, 'ratio_max': 9.2007, 'did_update': False}",
+    "insertId": "q4vt7efdv5ivl",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T03:26:15.098256857Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T03:26:15.215062413Z"
+  },
+  {
+    "textPayload": "2026-04-25 03:27:56,494 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.6101, 'value_loss': 0.7251, 'kl_loss': 3.1388, 'total_loss': 3.7489, 'ratio_mean': 1.0121, 'ratio_max': 12.1528, 'did_update': False}",
+    "insertId": "rio1shf2czwav",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T03:27:56.697953272Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T03:27:56.809016258Z"
+  },
+  {
+    "textPayload": "2026-04-25 03:53:04,220 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.6066, 'value_loss': 0.2369, 'kl_loss': 1.9157, 'total_loss': 2.5223, 'ratio_mean': 1.5421, 'ratio_max': 15.1209, 'did_update': False}",
+    "insertId": "1vffstffioig1e",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T03:53:04.298175315Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T03:53:04.414454470Z"
+  },
+  {
+    "textPayload": "2026-04-25 04:25:55,173 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 1.3834, 'value_loss': 0.7158, 'kl_loss': 3.1902, 'total_loss': 4.5736, 'ratio_mean': 1.5784, 'ratio_max': 30.5214, 'did_update': True}",
+    "insertId": "1f3uxx6fk9f8u6",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T04:25:55.298733Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T04:25:55.412702688Z"
+  },
+  {
+    "textPayload": "2026-04-25 04:49:37,894 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.5922, 'value_loss': 0.6143, 'kl_loss': 2.6678, 'total_loss': 3.26, 'ratio_mean': 1.0931, 'ratio_max': 13.0043, 'did_update': False}",
+    "insertId": "pkk3mgf751nvq",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649"
+      }
+    },
+    "timestamp": "2026-04-25T04:49:38.097965896Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T04:49:38.210392924Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:03:04,154 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.6072, 'value_loss': 0.4688, 'kl_loss': 2.7083, 'total_loss': 3.3154, 'ratio_mean': 1.3563, 'ratio_max': 12.365, 'did_update': False}",
+    "insertId": "ygdl6vfl2mdjx",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T05:03:04.298033864Z",
+    "labels": {
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:03:04.416856414Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:13:24,334 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2983, 'value_loss': 1.124, 'kl_loss': 2.7662, 'total_loss': 3.0645, 'ratio_mean': 0.7931, 'ratio_max': 10.0415, 'did_update': False}",
+    "insertId": "1rvlvivf6ee6hl",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T05:13:24.498513106Z",
+    "labels": {
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:13:24.617217119Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:24:15,536 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.5409, 'value_loss': 0.981, 'kl_loss': 2.6154, 'total_loss': 3.1564, 'ratio_mean': 1.1191, 'ratio_max': 8.316, 'did_update': False}",
+    "insertId": "c9ejizf74cju5",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T05:24:15.698502213Z",
+    "labels": {
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:24:15.815248369Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:25:24,175 [INFO]   PPO: {'raw_score': 5, 'reward': -0.1111, 'policy_loss': 0.5205, 'value_loss': 0.2335, 'kl_loss': 2.7626, 'total_loss': 3.2831, 'ratio_mean': 0.969, 'ratio_max': 7.4908, 'did_update': True}",
+    "insertId": "ldgmc8f9ui9pt",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "job_id": "2344732580869308416",
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0"
+      }
+    },
+    "timestamp": "2026-04-25T05:25:24.298181195Z",
+    "labels": {
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "log.file.name": "0.log",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:25:24.415263599Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:33:08,898 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.4182, 'value_loss': 0.3774, 'kl_loss': 2.2964, 'total_loss': 2.7145, 'ratio_mean': 0.8951, 'ratio_max': 6.7837, 'did_update': False}",
+    "insertId": "4qoil7f2apebm",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "project_id": "274690076649",
+        "task_name": "workerpool0-0",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T05:33:09.098587205Z",
+    "labels": {
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:33:09.215059048Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:45:12,446 [INFO]   PPO: {'raw_score': 3, 'reward': -0.5556, 'policy_loss': 0.3419, 'value_loss': 0.1041, 'kl_loss': 1.7882, 'total_loss': 2.1302, 'ratio_mean': 1.3872, 'ratio_max': 30.5212, 'did_update': False}",
+    "insertId": "1hbois2fkuu7u6",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T05:45:12.498358900Z",
+    "labels": {
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416",
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:45:12.610130346Z"
+  },
+  {
+    "textPayload": "2026-04-25 05:55:58,733 [INFO]   PPO: {'raw_score': 1, 'reward': -1.0, 'policy_loss': 0.2631, 'value_loss': 0.6958, 'kl_loss': 2.32, 'total_loss': 2.5831, 'ratio_mean': 0.9695, 'ratio_max': 4.5717, 'did_update': False}",
+    "insertId": "3dg0s9flb7cqs",
+    "resource": {
+      "type": "ml_job",
+      "labels": {
+        "task_name": "workerpool0-0",
+        "project_id": "274690076649",
+        "job_id": "2344732580869308416"
+      }
+    },
+    "timestamp": "2026-04-25T05:55:58.898313026Z",
+    "labels": {
+      "compute.googleapis.com/resource_id": "1643442833430302979",
+      "compute.googleapis.com/resource_name": "gk3-cml-0421-013235-b64a-nap-vxqfdegd-5f274842-26bw",
+      "log.file.name": "0.log",
+      "ml.googleapis.com/task_name": "workerpool0-0",
+      "ml.googleapis.com/job_id": "2344732580869308416"
+    },
+    "logName": "projects/rlaif-project/logs/workerpool0-0",
+    "receiveTimestamp": "2026-04-25T05:55:59.016029988Z"
+  }
+]
