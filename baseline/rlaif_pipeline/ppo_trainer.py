@@ -128,17 +128,21 @@ class PPOTrainer:
         
         value_pred = self._compute_values(input_ids_list, T)
         value_pred_clean = value_pred.detach()
-        if torch.isnan(value_pred_clean).any():
+        if not torch.isfinite(value_pred_clean).all():
             value_pred_clean = torch.zeros(T, device=self.device, dtype=self.dtype)
-            logger.warning("[PPO STEP] value baseline had nan — using zero baseline")
+            logger.warning("[PPO STEP] non-finite value baseline — using zero baseline")
  
-        advantages = rewards_per_token.clone() - value_pred_clean
-        adv_std = advantages.std()
-        advantages = (advantages - advantages.mean()) / (adv_std + 1e-8)
+        advantages = rewards_per_token.float() - value_pred_clean.float()
+        adv_std = advantages.std() if T > 1 else advantages.new_zeros(())
+        if T > 1:
+            advantages = (advantages - advantages.mean()) / (adv_std + 1e-8)
         logger.info(f"[PPO STEP] advantage std={adv_std.item():.4f} mean={rewards_per_token.mean().item():.4f} value_baseline_mean={value_pred_clean.mean().item():.4f}")
  
         
         new_logprobs = self._compute_new_logprobs(input_ids_list, T)
+        if not new_logprobs.requires_grad:
+            logger.warning("[PPO STEP] No replayable response tokens — skipping update.")
+            return {}
         logger.info(f"[PPO STEP] new_logprobs: mean={new_logprobs.mean().item():.4f} requires_grad={new_logprobs.requires_grad}")
  
         # PPO ratio (clamped to prevent float16 overflow)

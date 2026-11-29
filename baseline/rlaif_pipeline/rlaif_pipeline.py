@@ -76,7 +76,7 @@ def main(args):
     os.environ["HF_TOKEN"]               = hf_token
     os.environ["HUGGING_FACE_HUB_TOKEN"] = hf_token
  
-    vertexai.init(project="rlaif-project", location="us-central1")
+    vertexai.init(project=args.project, location="us-central1")
  
     simulator_gemini = GenerativeModel(
         args.gemini_version,
@@ -194,13 +194,13 @@ def main(args):
         all_scores = []
 
     output_file   = open(OUTPUT_LOCAL, "a" if checkpoint else "w")
-    example_count = len(processed_indices)
+    example_count = len(all_scores)
  
     logger.info("─" * 60)
     logger.info(f"RLAIF pipeline — single response + PPO")
     logger.info(f"  Total   : {len(rows)}")
-    logger.info(f"  Done    : {example_count}")
-    logger.info(f"  Left    : {len(rows) - example_count}")
+    logger.info(f"  Done    : {len(processed_indices)}")
+    logger.info(f"  Left    : {len(rows) - len(processed_indices)}")
     logger.info("─" * 60)
  
     for idx, row in enumerate(rows):
@@ -229,7 +229,6 @@ def main(args):
             )
         except Exception as e:
             logger.error(f"  Conversation failed: {e}")
-            processed_indices.add(idx)
             continue
  
         # Judge scores it 1-10
@@ -264,8 +263,10 @@ def main(args):
             f"OUTCOME={judgment.get('outcome','?')}"
         )
  
-        # PPO update!
-        if args.ppo and ppo_trainer is not None:
+        judge_failed = judgment.get("error") or judgment.get("outcome") == "judge_truncated"
+        if ppo_trainer is not None and judge_failed:
+            logger.warning("  Skipping PPO update because the judge did not return a usable score.")
+        elif ppo_trainer is not None:
             try:
                 ppo_metrics = ppo_trainer.step(
                     episode_logprobs=result["logprobs"],

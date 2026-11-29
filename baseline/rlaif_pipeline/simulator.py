@@ -143,16 +143,16 @@ def get_agent_response(model, tokenizer, conversation_history: list, kb_text: st
     raw_text      = tokenizer.decode(new_token_ids, skip_special_tokens=True).strip()
     response      = _hard_cutoff(raw_text)
  
-    # Guard: if model generates empty response (EOS immediately, common in well-trained models),
-    # send a safe fallback so Gemini doesn't crash with "value must not be empty"
-    if not response.strip():
+    if not response:
         logger.warning("[AGENT] Empty response after _hard_cutoff — using fallback phrase")
         response = "I'm checking the available flights for you. Could you confirm your travel dates?"
+        # The fallback is supplied by the simulator, so it has no policy tokens.
+        return response, torch.empty(0), new_token_ids[:0].detach().cpu()
  
     # Compute log probs for the tokens that made it into the final response
     scores        = torch.stack(outputs.scores, dim=1)
     log_probs_all = torch.log_softmax(scores, dim=-1)
-    token_logprobs = log_probs_all[ 0, torch.arange(len(new_token_ids)), s]
+    token_logprobs = log_probs_all[0].gather(1, new_token_ids.unsqueeze(1)).squeeze(1)
  
     # Only keep logprobs for tokens that survived the cutoff
     clean_ids = tokenizer(
