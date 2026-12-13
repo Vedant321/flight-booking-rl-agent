@@ -2,7 +2,7 @@
 
 A research prototype that trains a flight-booking assistant to ask for missing trip details and recommend itineraries grounded in a supplied flight inventory. The project explores whether **reinforcement learning from AI feedback (RLAIF)** can improve factual accuracy in multi-turn conversations.
 
-**[Project report and poster](final_project_ryadav4_sa69_vshinde.pdf)** · [PPO dashboard](baseline/rlaif_pipeline/dashboard_24th_April.png) · [Reproduce the plots](#reproduce-the-plots-locally)
+**[Project report and poster](final_project_ryadav4_sa69_vshinde.pdf)** · [Pilot results](#pilot-results) · [Full PPO dashboard](baseline/rlaif_pipeline/dashboard_24th_April.png)
 
 ## How it works
 
@@ -12,29 +12,17 @@ A research prototype that trains a flight-booking assistant to ask for missing t
 
 ## Pilot results
 
-The archived PPO run contains **43 scored episodes**, **8 logged optimizer updates**, and a **mean judge score of 1.88/10**. Twenty-nine episodes received the minimum score. The run exposed persistent grounding failures and gives us diagnostics for the next experiment. Improvement over the supervised baseline remains unmeasured on held-out scenarios.
+The archived PPO run contains **43 scored episodes**, **8 logged optimizer updates**, and a **mean judge score of 1.88/10**. Improvement over the supervised baseline remains unmeasured on held-out scenarios.
 
 ![Pilot PPO episode scores, five-episode rolling average, and neutral score reference line](baseline/rlaif_pipeline/training_curves_PPO_50_old.png)
 
-*Gemini judge scores during training. See the [PPO metrics log](baseline/rlaif_pipeline/RL_50_convo_log.json), [scored transcripts](baseline/rlaif_best_of_2.jsonl), and [full dashboard](baseline/rlaif_pipeline/dashboard_24th_April.png).*
+*Gemini judge scores over the course of training. The red line is the five-episode rolling average.*
 
-## Reproduce the plots locally
+![Pilot PPO reward distribution with 29 episodes in the minimum reward bin](baseline/rlaif_pipeline/plots/reward_histogram.png)
 
-This uses the checked-in run data and needs only Python 3. If you already have the repository, start from its root at the `python3` command.
+*Reward distribution for the same run. Twenty-nine episodes received the minimum reward of −1.*
 
-```bash
-git clone https://github.com/Vedant321/flight-booking-rl-agent.git
-cd flight-booking-rl-agent
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install numpy matplotlib
-python baseline/rlaif_pipeline/plot_training_graphs.py \
-  --input baseline/rlaif_best_of_2.jsonl --output ppo-scores.png --window 5
-python baseline/rlaif_pipeline/plot_all.py \
-  --input baseline/rlaif_pipeline/RL_50_convo_log.json --output ppo-dashboard.png --window 3
-```
-
-The dashboard command also writes individual charts to `plots/`.
+[PPO metrics log](baseline/rlaif_pipeline/RL_50_convo_log.json) · [Scored transcripts](baseline/rlaif_best_of_2.jsonl)
 
 ## Run training on Google Cloud
 
