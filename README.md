@@ -2,7 +2,7 @@
 
 A research prototype that trains a flight-booking assistant to ask for missing trip details and recommend itineraries grounded in a supplied flight inventory. The project explores whether **reinforcement learning from AI feedback (RLAIF)** can improve factual accuracy in multi-turn conversations.
 
-**[Project report and poster](final_project_ryadav4_sa69_vshinde.pdf)** · [Pilot results](#pilot-results) · [Full PPO dashboard](baseline/rlaif_pipeline/dashboard_24th_April.png)
+**[Project poster](#project-poster)** · [Full report](final_project_ryadav4_sa69_vshinde.pdf) · [Pilot results](#pilot-results) · [Full PPO dashboard](baseline/rlaif_pipeline/dashboard_24th_April.png)
 
 ## How it works
 
@@ -92,4 +92,9 @@ Look for transcripts under `gs://$BUCKET/rlaif/output/` and the PPO adapter unde
 
 - [SFT trainer](baseline/fine_tune/new_train_1.py) and [PPO runner](baseline/rlaif_pipeline/rlaif_pipeline.py)
 - [REINFORCE with baseline](baseline/Reinfore_baseline/) and [offline rollout samples](baseline/Offline_rl_datasets/)
-- [Final report and poster](final_project_ryadav4_sa69_vshinde.pdf) for experiment design, sample conversations, and limitations
+
+## Project poster
+
+[![University at Buffalo project poster on direct RLAIF for flight-booking dialogue with PPO and REINFORCE](docs/project-poster.png)](final_project_ryadav4_sa69_vshinde.pdf)
+
+*Click the poster to open the full report PDF.*
